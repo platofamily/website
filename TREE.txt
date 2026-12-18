@@ -1,0 +1,65 @@
+plato-family-site/
+├── README.md
+├── TREE.txt
+├── index.html
+├── data.js
+├── script.js
+├── style.css
+└── assets/
+    ├── brand/
+    │   ├── logo.png
+    │   ├── plato-sculpture.webp
+    │   ├── preloader-bg-pc.webp
+    │   └── preloader-bg-mobile.webp
+    ├── covers/
+    │   ├── cover-page.webp
+    │   ├── cover-level-1.webp
+    │   ├── cover-level-2.webp
+    │   ├── cover-level-3.webp
+    │   └── cover-level-4.webp
+    ├── ramadan-iftar/
+    │   ├── images/
+    │   │   ├── ramadan-iftar-image-1.webp
+    │   │   ├── 1.webp
+    │   │   ├── 2.webp
+    │   │   ├── 3.webp
+    │   │   ├── 4.webp
+    │   │   ├── 5.webp
+    │   │   ├── 6.webp
+    │   │   ├── 7.webp
+    │   │   ├── 8.webp
+    │   │   ├── 9.webp
+    │   │   ├── 10.webp
+    │   │   ├── 11.webp
+    │   │   ├── 12.webp
+    │   │   ├── 13.webp
+    │   │   └── 14.webp
+    │   └── videos/
+    │       ├── viftar-4-1.mp4
+    │       ├── viftar-4-2.mp4
+    │       ├── viftar-5.mp4
+    │       ├── viftar-6.mp4
+    │       └── viftar-7.mp4
+    ├── albums/
+    │   ├── exams-other/
+    │   │   ├── exam-1.webp
+    │   │   ├── 1.webp
+    │   │   ├── ...
+    │   │   └── 46.webp
+    │   ├── events/
+    │   │   ├── event-1.webp
+    │   │   ├── 1.webp
+    │   │   ├── ...
+    │   │   └── 21.webp
+    │   ├── outings/
+    │   │   ├── outing-1.webp
+    │   │   ├── 1.webp
+    │   │   ├── 2.webp
+    │   │   └── 3.webp
+    │   └── fayoum-trip/
+    │       ├── fayoum-trip-1.webp
+    │       ├── 1.webp
+    │       └── 2.webp
+    └── videos/
+        └── laqatat/
+            └── laqatat-1.mp4

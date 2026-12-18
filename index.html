@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الموقع الرسمي لأسرة PLATO — أسرة قسم الفلسفة، كلية الآداب، جامعة الإسكندرية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" role="dialog" aria-modal="true" aria-label="شاشة الترحيب">
+    <div class="preloader__card">
+      <img id="preloaderSculpture" class="preloader__sculpture" src="assets/brand/plato-sculpture.webp" alt="مجسم أفلاطون - أسرة PLATO" />
+      <h1 class="preloader__title">أسرة PLATO</h1>
+      <p class="preloader__sub">الموقع الرسمي لأسرة PLATO — أسرة قسم الفلسفة، كلية الآداب، جامعة الإسكندرية</p>
+      <button id="enterSiteBtn" class="preloader__enter" type="button">دخول الموقع</button>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <img id="brandLogo" class="brand__logo" src="assets/brand/logo.png" alt="شعار أسرة PLATO" />
+      <span>
+        <span class="brand__name">أسرة PLATO</span>
+        <span class="brand__tag">قسم الفلسفة • جامعة الإسكندرية</span>
+      </span>
+    </a>
+
+    <div class="topbar__actions">
+      <button id="themeToggleBtn" class="icon-btn" type="button" aria-pressed="false">ليالي الأكاديميا</button>
+      <button id="drawerOpenBtn" class="icon-btn" type="button" aria-label="فتح القائمة">القائمة</button>
+    </div>
+  </header>
+
+  <!-- Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="navDrawer" class="drawer" aria-hidden="true" aria-label="القائمة الجانبية">
+    <div class="modal__top">
+      <strong>أقسام أسرة PLATO</strong>
+      <button id="drawerCloseBtn" class="icon-btn" type="button">إغلاق</button>
+    </div>
+    <a class="drawer__link" href="#home">الرئيسية</a>
+    <a class="drawer__link" href="#about">نبذة عنا</a>
+    <a class="drawer__link" href="#levels">الفرق الدراسية</a>
+    <a class="drawer__link" href="#ramadan">إفطارات رمضان</a>
+    <a class="drawer__link" href="#albums">الألبومات</a>
+    <a class="drawer__link" href="#videos">الفيديوهات</a>
+  </aside>
+
+  <main class="container">
+    <!-- Hero -->
+    <section id="home" class="hero" aria-label="المقدمة">
+      <img id="heroCover" class="hero__img" src="assets/covers/cover-page.webp" alt="غلاف موقع أسرة PLATO" />
+      <div class="hero__overlay">
+        <span class="hero__badge">تأسست 2015 • الدورة 2026/2027</span>
+        <h1 class="hero__title">أسرة PLATO</h1>
+        <p class="hero__text">
+          الموقع الرسمي لأسرة PLATO — أسرة قسم الفلسفة، كلية الآداب، جامعة الإسكندرية.
+        </p>
+        <div id="leadershipStrip" class="leadership-strip"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">نبذة عنا</h2>
+        </div>
+      </div>
+      <div class="about-box">
+        <p id="aboutSummary" style="margin: 0;"></p>
+        <ul id="aboutHighlights" class="about-list"></ul>
+      </div>
+    </section>
+
+    <!-- Levels -->
+    <section id="levels" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">الفرق الدراسية</h2>
+          <p class="section__desc">أقسام الطلاب داخل قسم الفلسفة بكلية الآداب.</p>
+        </div>
+      </div>
+      <div id="levelsGrid" class="grid grid--levels"></div>
+    </section>
+
+    <!-- Ramadan Iftar -->
+    <section id="ramadan" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">إفطارات رمضان</h2>
+          <p class="section__desc">توثيق الصور والفيديوهات المتاحة من إفطارات الأسرة.</p>
+        </div>
+      </div>
+
+      <div class="ramadan-banner">
+        <img
+          id="ramadanCover"
+          class="ramadan-banner__img"
+          src="assets/ramadan-iftar/images/ramadan-iftar-image-1.webp"
+          alt="غلاف إفطارات رمضان - أسرة PLATO"
+        />
+        <div>
+          <h3 style="margin: 0 0 8px;">8 إفطارات رمضانية متتالية</h3>
+          <p id="ramadanDesc" style="margin: 0 0 14px; color: var(--ink-muted);"></p>
+          <div id="ramadanThumbs" class="thumbs"></div>
+        </div>
+      </div>
+
+      <div id="ramadanVideosGrid" class="grid grid--videos"></div>
+    </section>
+
+    <!-- Albums -->
+    <section id="albums" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">الألبومات</h2>
+          <p class="section__desc">الامتحانات والفعاليات والرحلات والخروجات.</p>
+        </div>
+      </div>
+      <div id="albumsGrid" class="grid grid--albums"></div>
+    </section>
+
+    <!-- Department Videos -->
+    <section id="videos" class="section">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">لقطات وأرشيف الفيديو</h2>
+          <p class="section__desc">توثيق مرئي لأنشطة القسم والأسرة.</p>
+        </div>
+      </div>
+      <div id="departmentVideosGrid" class="grid grid--videos"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p id="copyrightText" style="margin: 0;">جميع الحقوق محفوظة © أسرة PLATO</p>
+    </footer>
+  </main>
+
+  <!-- Album Modal -->
+  <div id="albumModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel">
+      <div class="modal__top">
+        <h3 id="albumModalTitle" style="margin: 0;">الألبوم</h3>
+        <button id="closeAlbumModal" class="icon-btn" type="button">إغلاق</button>
+      </div>
+      <div id="albumModalGrid" class="modal__grid"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel">
+      <div class="modal__top">
+        <strong>معاينة الصورة</strong>
+        <button id="closeLightbox" class="icon-btn" type="button">إغلاق</button>
+      </div>
+      <img id="lightboxImg" class="lightbox__img" src="" alt="معاينة الصورة" />
+    </div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav" aria-label="التنقل السفلي">
+    <a class="bottom-nav__item is-active" href="#home">الرئيسية</a>
+    <a class="bottom-nav__item" href="#about">نبذة</a>
+    <a class="bottom-nav__item" href="#ramadan">رمضان</a>
+    <a class="bottom-nav__item" href="#albums">الألبومات</a>
+    <a class="bottom-nav__item" href="#videos">الفيديو</a>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
